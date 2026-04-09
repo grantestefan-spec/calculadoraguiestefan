@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>App Ejercicios</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">/* =======================
+   ESTILO GENERAL
+======================= */
+QMainWindow {
+    background-color: #F4FBF6; /* verde muy claro */
+    font-family: &quot;Segoe UI&quot;, &quot;Arial&quot;;
+    font-size: 18pt;
+    color: #2E4F3E;
+}
+
+/* =======================
+   MENÚ SUPERIOR
+======================= */
+QMenuBar {
+    background-color: #DFF5E3; /* verde claro suave */
+    border: none;
+    padding: 6px;
+    spacing: 12px;
+}
+
+/* Items del menú */
+QMenuBar::item {
+    background: transparent;
+    padding: 8px 16px;
+    border-radius: 6px;
+    color: #2E4F3E;
+}
+
+/* Hover en menú */
+QMenuBar::item:selected {
+    background-color: #BFE8C8; /* verde más intenso */
+    color: #1F3A2D;
+}
+
+/* =======================
+   MENÚ DESPLEGABLE
+======================= */
+QMenu {
+    background-color: #FFFFFF;
+    border: 1px solid #CDE8D2;
+    padding: 6px;
+}
+
+/* Items dentro del menú */
+QMenu::item {
+    padding: 10px 20px;
+    border-radius: 6px;
+    color: #2E4F3E;
+}
+
+/* Hover en items */
+QMenu::item:selected {
+    background-color: #DFF5E3;
+    color: #1F3A2D;
+}
+
+/* Separadores */
+QMenu::separator {
+    height: 1px;
+    background: #CDE8D2;
+    margin: 6px 10px;
+}
+
+/* =======================
+   ACCIONES (QAction)
+   Nota: QAction hereda estilo desde QMenu::item
+======================= */
+
+/* Opcional: efecto deshabilitado */
+QMenu::item:disabled {
+    color: #A0B8A8;
+}
+
+/* =======================
+   EFECTOS GENERALES
+======================= */
+QToolTip {
+    background-color: #FFFFFF;
+    color: #2E4F3E;
+    border: 1px solid #CDE8D2;
+    padding: 6px;
+    font-size: 16pt;
+}</string>
+  </property>
+  <widget class="QWidget" name="centralwidget"/>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>800</width>
+     <height>44</height>
+    </rect>
+   </property>
+   <widget class="QMenu" name="menuEjercicios">
+    <property name="title">
+     <string>Ejercicio</string>
+    </property>
+    <addaction name="actionCalculadora"/>
+    <addaction name="separator"/>
+    <addaction name="actionSalir"/>
+   </widget>
+   <addaction name="menuEjercicios"/>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+  <action name="actionCalculadora">
+   <property name="text">
+    <string>Calculadora</string>
+   </property>
+  </action>
+  <action name="actionSalir">
+   <property name="text">
+    <string>Salir</string>
+   </property>
+  </action>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

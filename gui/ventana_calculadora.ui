@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Dialog</class>
+ <widget class="QDialog" name="Dialog">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>796</width>
+    <height>685</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Calculadora Estefan</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">/* Fondo general del diálogo */
+QDialog {
+    background-color: #f5f7fa;
+}
+
+/* Etiquetas */
+QLabel {
+    color: #333333;
+    font-size: 13px;
+    font-weight: 500;
+}
+QLabel#label_resultado {
+    color: #333333;
+    font-size: 48px;
+    font-weight: 500;
+}
+
+/* Campos de texto */
+QLineEdit {
+    background-color: #ffffff;
+    border: 1px solid #dcdfe6;
+    border-radius: 6px;
+    padding: 6px;
+    font-size: 13px;
+    color: #333333;
+}
+
+/* Efecto cuando se selecciona el campo */
+QLineEdit:focus {
+    border: 1px solid #409eff;
+    background-color: #ffffff;
+}
+
+/* Botón */
+QPushButton {
+    background-color: #409eff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 8px;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+/* Hover del botón */
+QPushButton:hover {
+    background-color: #66b1ff;
+}
+
+/* Botón presionado */
+QPushButton:pressed {
+    background-color: #337ecc;
+}</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout_2">
+   <item>
+    <layout class="QVBoxLayout" name="verticalLayout">
+     <item>
+      <layout class="QGridLayout" name="gridLayout">
+       <item row="0" column="0">
+        <widget class="QLabel" name="label">
+         <property name="text">
+          <string>Numero 1</string>
+         </property>
+        </widget>
+       </item>
+       <item row="0" column="1">
+        <widget class="QLineEdit" name="edit_numero1"/>
+       </item>
+       <item row="1" column="0">
+        <widget class="QLabel" name="label_2">
+         <property name="text">
+          <string>Numero 2</string>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="1">
+        <widget class="QLineEdit" name="edit_numero2"/>
+       </item>
+      </layout>
+     </item>
+     <item>
+      <widget class="QPushButton" name="botonSumar">
+       <property name="text">
+        <string>SUMA</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QLabel" name="label_resultado">
+       <property name="font">
+        <font>
+         <pointsize>-1</pointsize>
+         <weight>62</weight>
+         <bold>true</bold>
+        </font>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">/* Fondo general del diálogo */
+QDialog {
+    background-color: #f5f7fa;
+}
+
+/* Etiquetas */
+QLabel {
+    color: #333333;
+    font-size: 13px;
+    font-weight: 500;
+}
+QLabel#label_resultado {
+    color: #333333;
+    font-size: 48px;
+    font-weight: 500;
+}
+/* Campos de texto */
+QLineEdit {
+    background-color: #ffffff;
+    border: 1px solid #dcdfe6;
+    border-radius: 6px;
+    padding: 6px;
+    font-size: 13px;
+    color: #333333;
+}
+
+/* Efecto cuando se selecciona el campo */
+QLineEdit:focus {
+    border: 1px solid #409eff;
+    background-color: #ffffff;
+}
+
+/* Botón */
+QPushButton {
+    background-color: #409eff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 8px;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+/* Hover del botón */
+QPushButton:hover {
+    background-color: #66b1ff;
+}
+
+/* Botón presionado */
+QPushButton:pressed {
+    background-color: #337ecc;
+}</string>
+       </property>
+       <property name="text">
+        <string>0</string>
+       </property>
+       <property name="alignment">
+        <set>Qt::AlignCenter</set>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
